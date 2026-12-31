@@ -6,5 +6,6 @@ Everything is in `index.html`; pictures are in `img/`. Things you may want to ed
 
 - `LINKS`: the register, sponsor and donate links
 - `GOLFERS`: how many golfers have signed up, and the goal
+- `MONEY`: how much has been raised for 2027, and the goal
 - `PRIZES`: examples of last year's raffle prizes
 - `SPONSORS`: last year's sponsor logos
